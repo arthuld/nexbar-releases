@@ -1,19 +1,35 @@
 {
-    "versao":  "0.9.0",
-    "sha256":  "1f1d749507b249dbcaf776734aac3ac77d0db5d34a41bfaa38f8558849268414",
-    "novidades":  "• Notificações dos apps na ilha\n• Avisos dos agentes de IA no mesmo formato\n• Atualizações pela página de versões do GitHub",
+    "versao":  "0.10.0",
+    "sha256":  "02a3799f3ba80782b6a377e95442167448bc22fc297194cde416c6f36cff2712",
+    "novidades":  "• Só a notificação da ilha aparece\n• Aba Notificações\n• Barra em blocos\n• Música e CPU na barra\n• Pastas fixadas na barra\n• Mais de três players na aba Música\n• Logo do Nexbar",
     "itens":  [
                   {
-                      "titulo":  "Notificações dos apps na ilha",
-                      "texto":  "Ela cresce e mostra ícone, título e até duas linhas por 4 segundos (de 2 a 10, na personalização)."
+                      "titulo":  "Só a notificação da ilha aparece",
+                      "texto":  "O aviso do Windows fica escondido enquanto o Nexbar está aberto, sem mudar nenhuma configuração dele, e volta ao fechar, em uma queda ou quando a ilha não está à vista."
                   },
                   {
-                      "titulo":  "Avisos dos agentes de IA no mesmo formato",
-                      "texto":  "Com o projeto de onde vieram."
+                      "titulo":  "Aba Notificações",
+                      "texto":  "As da central do Windows, empilhadas por app, da mais nova para a mais antiga."
                   },
                   {
-                      "titulo":  "Atualizações pela página de versões do GitHub",
-                      "texto":  "Assim o GitHub conta quantas vezes cada versão foi baixada."
+                      "titulo":  "Barra em blocos",
+                      "texto":  "Iniciar, apps, segundo plano, ícones de estado e relógio viram blocos que se juntam em grupos à esquerda, no centro ou à direita, cada grupo com o próprio fundo."
+                  },
+                  {
+                      "titulo":  "Música e CPU na barra",
+                      "texto":  "Dois blocos novos, desligados por padrão: o que está tocando e CPU e memória."
+                  },
+                  {
+                      "titulo":  "Pastas fixadas na barra",
+                      "texto":  "Botão direito em uma janela do Explorador de Arquivos, \"Fixar a pasta…\"."
+                  },
+                  {
+                      "titulo":  "Mais de três players na aba Música",
+                      "texto":  "Três por vez."
+                  },
+                  {
+                      "titulo":  "Logo do Nexbar",
+                      "texto":  "O N em fita, prata e verde-lima, no executável, na personalização e no instalador."
                   }
               ]
 }
