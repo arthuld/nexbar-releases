@@ -1,5 +1,5 @@
 {
-    "versao":  "0.6.0",
-    "sha256":  "4dff43abb6fac63b3de9cf5cd038b1ca6c062c7ecbd1ad51ffb7cfcdca875506",
-    "novidades":  "• Aba Agentes: Claude Code, Codex, Antigravity e OpenCode\n• Instalador .msi\n• Procurar atualizações"
+    "versao":  "0.7.0",
+    "sha256":  "96d0de82f5c7ce84aa664096b95963cae6182446f6156a9a41570f99efcd23b6",
+    "novidades":  "• A barra pode sumir sozinha\n• Nova tela de personalização\n• Escolha o que aparece e o tamanho de cada parte\n• Restaurar padrões, com desfazer\n• Tela cheia: esconder a ilha, a barra, as duas ou nenhuma\n• Hora em 12 ou 24 horas"
 }
