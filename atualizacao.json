@@ -1,39 +1,19 @@
 {
-    "versao":  "0.8.0",
-    "sha256":  "972f7997718c440d0521077dffc807ee5f15ad19521aec509accdc20d40ae6a0",
-    "novidades":  "• Avisos com o tema do Nexbar\n• Tela de atualização nova\n• Menus com as suas cores\n• Aba Tempo\n• Aba Guardados\n• Microfone com Win + Alt + S\n• Leitores de tela\n• Brilho em notebooks",
+    "versao":  "0.9.0",
+    "sha256":  "1f1d749507b249dbcaf776734aac3ac77d0db5d34a41bfaa38f8558849268414",
+    "novidades":  "• Notificações dos apps na ilha\n• Avisos dos agentes de IA no mesmo formato\n• Atualizações pela página de versões do GitHub",
     "itens":  [
                   {
-                      "titulo":  "Avisos com o tema do Nexbar",
-                      "texto":  "Perguntas, erros e confirmações deixam de usar as caixas do Windows."
+                      "titulo":  "Notificações dos apps na ilha",
+                      "texto":  "Ela cresce e mostra ícone, título e até duas linhas por 4 segundos (de 2 a 10, na personalização)."
                   },
                   {
-                      "titulo":  "Tela de atualização nova",
-                      "texto":  "Lista o que muda, mostra quanto falta baixar e acompanha a instalação, sem a janela do instalador."
+                      "titulo":  "Avisos dos agentes de IA no mesmo formato",
+                      "texto":  "Com o projeto de onde vieram."
                   },
                   {
-                      "titulo":  "Menus com as suas cores",
-                      "texto":  "Na ilha, na barra, nos apps e nas listas da personalização."
-                  },
-                  {
-                      "titulo":  "Aba Tempo",
-                      "texto":  "Timer de foco de 15, 25 ou 50 minutos, com o que falta na ilha fechada, e lembretes que se repetem."
-                  },
-                  {
-                      "titulo":  "Aba Guardados",
-                      "texto":  "O que você copiou, para usar de novo, e uma prateleira: arraste arquivos até a ilha e leve-os para onde quiser."
-                  },
-                  {
-                      "titulo":  "Microfone com Win + Alt + S",
-                      "texto":  "Liga e desliga de qualquer lugar, e a ilha mostra o estado."
-                  },
-                  {
-                      "titulo":  "Leitores de tela",
-                      "texto":  "Ilha, barra, personalização e avisos têm nome, estado e ação para o Narrador e similares."
-                  },
-                  {
-                      "titulo":  "Brilho em notebooks",
-                      "texto":  "O controle passa a alcançar a tela embutida, além dos monitores que já funcionavam."
+                      "titulo":  "Atualizações pela página de versões do GitHub",
+                      "texto":  "Assim o GitHub conta quantas vezes cada versão foi baixada."
                   }
               ]
 }
