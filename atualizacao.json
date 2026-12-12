@@ -1,15 +1,23 @@
 {
-    "versao":  "0.11.1",
-    "sha256":  "94b3e73b4a110a0a61d9ce790b6f127e47618c73d48f48ba8979a740de248930",
-    "novidades":  "• Troca de abas da ilha em fade rápido\n• Ícones da barra sem se encavalar",
+    "versao":  "0.12.0",
+    "sha256":  "98d4d40945201dcdad3e75db56ecad8e7f20f93da7db37d475c1cda3592d3df7",
+    "novidades":  "• Volume, Caps Lock e Num Lock na ilha\n• Tecla Windows abre o Iniciar do Nexbar\n• Apps em segundo plano atrás de uma seta\n• Ilha discreta",
     "itens":  [
                   {
-                      "titulo":  "Troca de abas da ilha em fade rápido",
-                      "texto":  "A página antiga some antes de a nova aparecer, e as duas só andam um pouco, em vez de deslizarem a largura inteira uma por cima da outra."
+                      "titulo":  "Volume, Caps Lock e Num Lock na ilha",
+                      "texto":  "As teclas de volume mudam o volume pelo Nexbar, de 2 em 2%, e a ilha mostra o nível no lugar do aviso do Windows."
                   },
                   {
-                      "titulo":  "Ícones da barra sem se encavalar",
-                      "texto":  "O app que abre ou é fixado só aparece quando os vizinhos já abriram espaço, e o que fecha some antes de eles chegarem."
+                      "titulo":  "Tecla Windows abre o Iniciar do Nexbar",
+                      "texto":  "Apertar e soltar a tecla sozinha abre o nosso Iniciar na barra do monitor do mouse."
+                  },
+                  {
+                      "titulo":  "Apps em segundo plano atrás de uma seta",
+                      "texto":  "A barra mostra só a seta, como no Windows."
+                  },
+                  {
+                      "titulo":  "Ilha discreta",
+                      "texto":  "Em Ilha, \"Quando aparece\", a opção \"Só um traço no topo\" deixa só um traço fino, como a barrinha do iPhone."
                   }
               ]
 }
