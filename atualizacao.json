@@ -1,43 +1,15 @@
 {
-    "versao":  "0.11.0",
-    "sha256":  "38ca10c87f4eb347172003fc0833e2d6b3968f8cdad8e760c7c88d75cc84ebc1",
-    "novidades":  "• Painel do relógio\n• Menu Iniciar do Nexbar\n• Notificações por app, como no Windows\n• Agentes com o ícone do app\n• Menos memória\n• Realce do mouse que desliza\n• Abas sempre no centro da ilha\n• Animações sem passar do ponto\n• Design system",
+    "versao":  "0.11.1",
+    "sha256":  "94b3e73b4a110a0a61d9ce790b6f127e47618c73d48f48ba8979a740de248930",
+    "novidades":  "• Troca de abas da ilha em fade rápido\n• Ícones da barra sem se encavalar",
     "itens":  [
                   {
-                      "titulo":  "Painel do relógio",
-                      "texto":  "O clique na hora abre, sobre ela, as notificações por app e um cartão com a data, o calendário do mês (setas trocam o mês) e o foco de 15, 25 ou 50 minutos."
+                      "titulo":  "Troca de abas da ilha em fade rápido",
+                      "texto":  "A página antiga some antes de a nova aparecer, e as duas só andam um pouco, em vez de deslizarem a largura inteira uma por cima da outra."
                   },
                   {
-                      "titulo":  "Menu Iniciar do Nexbar",
-                      "texto":  "Busca que ignora acentos (Enter abre o primeiro achado), os fixados da barra em grade, todos os apps em lista e, embaixo, Configurações, Bloquear e Energia."
-                  },
-                  {
-                      "titulo":  "Notificações por app, como no Windows",
-                      "texto":  "Cada app tem um cabeçalho com ícone e quantas."
-                  },
-                  {
-                      "titulo":  "Agentes com o ícone do app",
-                      "texto":  "A aba Agentes e os avisos usam o ícone do Claude, Codex, Antigravity ou OpenCode instalado, e os avisos ganham contorno na cor dele."
-                  },
-                  {
-                      "titulo":  "Menos memória",
-                      "texto":  "Ao fechar a ilha ou um painel, o desenho devolve a memória que guardava: a ilha parada caiu de 31 MB para 21 MB neste PC."
-                  },
-                  {
-                      "titulo":  "Realce do mouse que desliza",
-                      "texto":  "Na ilha, o realce vai de uma peça para a outra em vez de piscar, e custa de 4 a 10 vezes menos CPU, porque a página não é repintada."
-                  },
-                  {
-                      "titulo":  "Abas sempre no centro da ilha",
-                      "texto":  ""
-                  },
-                  {
-                      "titulo":  "Animações sem passar do ponto",
-                      "texto":  "Três curvas: o que aparece desacelera, o que some acelera e o que muda de lugar é suave nas duas pontas."
-                  },
-                  {
-                      "titulo":  "Design system",
-                      "texto":  "Tamanhos, cores, raios e durações num lugar só (src/tema.rs), descritos em [docs/design-system.md](docs/design-system.md)."
+                      "titulo":  "Ícones da barra sem se encavalar",
+                      "texto":  "O app que abre ou é fixado só aparece quando os vizinhos já abriram espaço, e o que fecha some antes de eles chegarem."
                   }
               ]
 }
