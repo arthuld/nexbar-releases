@@ -1,23 +1,11 @@
 {
-    "versao":  "0.12.0",
-    "sha256":  "98d4d40945201dcdad3e75db56ecad8e7f20f93da7db37d475c1cda3592d3df7",
-    "novidades":  "• Volume, Caps Lock e Num Lock na ilha\n• Tecla Windows abre o Iniciar do Nexbar\n• Apps em segundo plano atrás de uma seta\n• Ilha discreta",
+    "versao":  "0.12.1",
+    "sha256":  "7169d8eb22cf55aa668de394e1eadc2d1315561f2e4690f8377e50a17938f3f9",
+    "novidades":  "• O traço do topo segue o estilo da ilha",
     "itens":  [
                   {
-                      "titulo":  "Volume, Caps Lock e Num Lock na ilha",
-                      "texto":  "As teclas de volume mudam o volume pelo Nexbar, de 2 em 2%, e a ilha mostra o nível no lugar do aviso do Windows."
-                  },
-                  {
-                      "titulo":  "Tecla Windows abre o Iniciar do Nexbar",
-                      "texto":  "Apertar e soltar a tecla sozinha abre o nosso Iniciar na barra do monitor do mouse."
-                  },
-                  {
-                      "titulo":  "Apps em segundo plano atrás de uma seta",
-                      "texto":  "A barra mostra só a seta, como no Windows."
-                  },
-                  {
-                      "titulo":  "Ilha discreta",
-                      "texto":  "Em Ilha, \"Quando aparece\", a opção \"Só um traço no topo\" deixa só um traço fino, como a barrinha do iPhone."
+                      "titulo":  "O traço do topo segue o estilo da ilha",
+                      "texto":  "No modo \"Só um traço no topo\", o traço usa a cor do tema e a opacidade escolhidas em Aparência, como a ilha, em vez de um cinza fixo."
                   }
               ]
 }
