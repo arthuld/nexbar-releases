@@ -1,35 +1,43 @@
 {
-    "versao":  "0.10.0",
-    "sha256":  "02a3799f3ba80782b6a377e95442167448bc22fc297194cde416c6f36cff2712",
-    "novidades":  "• Só a notificação da ilha aparece\n• Aba Notificações\n• Barra em blocos\n• Música e CPU na barra\n• Pastas fixadas na barra\n• Mais de três players na aba Música\n• Logo do Nexbar",
+    "versao":  "0.11.0",
+    "sha256":  "38ca10c87f4eb347172003fc0833e2d6b3968f8cdad8e760c7c88d75cc84ebc1",
+    "novidades":  "• Painel do relógio\n• Menu Iniciar do Nexbar\n• Notificações por app, como no Windows\n• Agentes com o ícone do app\n• Menos memória\n• Realce do mouse que desliza\n• Abas sempre no centro da ilha\n• Animações sem passar do ponto\n• Design system",
     "itens":  [
                   {
-                      "titulo":  "Só a notificação da ilha aparece",
-                      "texto":  "O aviso do Windows fica escondido enquanto o Nexbar está aberto, sem mudar nenhuma configuração dele, e volta ao fechar, em uma queda ou quando a ilha não está à vista."
+                      "titulo":  "Painel do relógio",
+                      "texto":  "O clique na hora abre, sobre ela, as notificações por app e um cartão com a data, o calendário do mês (setas trocam o mês) e o foco de 15, 25 ou 50 minutos."
                   },
                   {
-                      "titulo":  "Aba Notificações",
-                      "texto":  "As da central do Windows, empilhadas por app, da mais nova para a mais antiga."
+                      "titulo":  "Menu Iniciar do Nexbar",
+                      "texto":  "Busca que ignora acentos (Enter abre o primeiro achado), os fixados da barra em grade, todos os apps em lista e, embaixo, Configurações, Bloquear e Energia."
                   },
                   {
-                      "titulo":  "Barra em blocos",
-                      "texto":  "Iniciar, apps, segundo plano, ícones de estado e relógio viram blocos que se juntam em grupos à esquerda, no centro ou à direita, cada grupo com o próprio fundo."
+                      "titulo":  "Notificações por app, como no Windows",
+                      "texto":  "Cada app tem um cabeçalho com ícone e quantas."
                   },
                   {
-                      "titulo":  "Música e CPU na barra",
-                      "texto":  "Dois blocos novos, desligados por padrão: o que está tocando e CPU e memória."
+                      "titulo":  "Agentes com o ícone do app",
+                      "texto":  "A aba Agentes e os avisos usam o ícone do Claude, Codex, Antigravity ou OpenCode instalado, e os avisos ganham contorno na cor dele."
                   },
                   {
-                      "titulo":  "Pastas fixadas na barra",
-                      "texto":  "Botão direito em uma janela do Explorador de Arquivos, \"Fixar a pasta…\"."
+                      "titulo":  "Menos memória",
+                      "texto":  "Ao fechar a ilha ou um painel, o desenho devolve a memória que guardava: a ilha parada caiu de 31 MB para 21 MB neste PC."
                   },
                   {
-                      "titulo":  "Mais de três players na aba Música",
-                      "texto":  "Três por vez."
+                      "titulo":  "Realce do mouse que desliza",
+                      "texto":  "Na ilha, o realce vai de uma peça para a outra em vez de piscar, e custa de 4 a 10 vezes menos CPU, porque a página não é repintada."
                   },
                   {
-                      "titulo":  "Logo do Nexbar",
-                      "texto":  "O N em fita, prata e verde-lima, no executável, na personalização e no instalador."
+                      "titulo":  "Abas sempre no centro da ilha",
+                      "texto":  ""
+                  },
+                  {
+                      "titulo":  "Animações sem passar do ponto",
+                      "texto":  "Três curvas: o que aparece desacelera, o que some acelera e o que muda de lugar é suave nas duas pontas."
+                  },
+                  {
+                      "titulo":  "Design system",
+                      "texto":  "Tamanhos, cores, raios e durações num lugar só (src/tema.rs), descritos em [docs/design-system.md](docs/design-system.md)."
                   }
               ]
 }
