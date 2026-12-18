@@ -1,23 +1,19 @@
 {
-    "versao":  "0.29.0",
-    "sha256":  "862d0a23f095ff78e5fdc9fc00420acfcc8d8538e2e62fc2b6d9c990f3c88637",
-    "novidades":  "• Aba Controles\n• Silenciar ilha\n• Aba Sistema\n• Bateria na aba Sistema",
+    "versao":  "0.30.0",
+    "sha256":  "d09cc46d072a77a4751b72b89d7a443cd403495fb00b204d959dd9b1810f730b",
+    "novidades":  "• Quem espera você vem primeiro\n• Limites à vista quando importam\n• Balão com todos os limites",
     "itens":  [
                   {
-                      "titulo":  "Aba Controles",
-                      "texto":  "Volume e brilho viram colunas que enchem de baixo para cima, com clique, arraste e roda do mouse."
+                      "titulo":  "Quem espera você vem primeiro",
+                      "texto":  "O agente parado esperando sua resposta ganha um cartão em destaque, com Abrir o terminal e Lembrar depois."
                   },
                   {
-                      "titulo":  "Silenciar ilha",
-                      "texto":  "Um botão na aba Controles desliga as notificações dos apps na ilha."
+                      "titulo":  "Limites à vista quando importam",
+                      "texto":  "A partir de 70% de uso, o limite aparece na linha do agente, em laranja ou em vermelho quando esgota."
                   },
                   {
-                      "titulo":  "Aba Sistema",
-                      "texto":  "CPU, memória e GPU num só gráfico, com disco, rede e há quanto tempo o PC está ligado."
-                  },
-                  {
-                      "titulo":  "Bateria na aba Sistema",
-                      "texto":  "Carga, tempo até encher ou acabar, saúde da bateria e modo de energia, em notebooks."
+                      "titulo":  "Balão com todos os limites",
+                      "texto":  "Passando o mouse sobre um agente, aparecem todos os limites e quando cada um renova."
                   }
               ]
 }
