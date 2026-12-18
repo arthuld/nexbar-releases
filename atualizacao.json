@@ -1,0 +1,17 @@
+{
+    "versao":  "0.24.0",
+    "sha256":  "ea2f5ae249358daac374acbe51612f4b9b1005966c4584525decae7147a5160d",
+    "novidades":  "• Licença",
+    "itens":  [
+                  {
+                      "titulo":  "Licença",
+                      "texto":  "Depois do período de teste, o Nexbar pede uma chave de licença."
+                  }
+              ],
+    "linux":  {
+                  "deb":  "nexbar_0.24.0_amd64.deb",
+                  "tar":  "nexbar_0.24.0_amd64.tar.gz",
+                  "sha256_deb":  "84615939a89cd083b4524ee0622ecc7ffa16747ad67c83120ffca44402487ddd",
+                  "sha256_tar":  "ef4328de986376961a5cf2d60c8b9ff5ca9586157cfd41aa0269a859318097ae"
+              }
+}

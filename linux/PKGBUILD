@@ -1,0 +1,27 @@
+# Maintainer: Nexbar <nexbar@adprod.com.br>
+pkgname=nexbar-bin
+pkgver=0.24.0
+pkgrel=1
+pkgdesc="Ilha dinâmica no topo da tela, barra de tarefas e avisos de agentes de IA para Linux (X11)"
+arch=('x86_64')
+url="https://nexbar.adprod.com.br"
+license=('custom:Proprietary')
+depends=('glibc' 'fontconfig')
+optdepends=(
+  'pipewire-pulse: controle de volume via pactl (PipeWire)'
+  'libpulse: controle de volume via pactl (PulseAudio)'
+)
+provides=('nexbar')
+conflicts=('nexbar')
+source=("https://github.com/arthuld/nexbar-releases/releases/download/v${pkgver}/nexbar_${pkgver}_amd64.tar.gz")
+sha256sums=('ef4328de986376961a5cf2d60c8b9ff5ca9586157cfd41aa0269a859318097ae')
+
+package() {
+  cd "${srcdir}"
+  install -Dm755 "nexbar" "${pkgdir}/usr/bin/nexbar"
+  install -Dm644 "nexbar.desktop" "${pkgdir}/usr/share/applications/nexbar.desktop"
+  install -Dm644 "icons/48x48/nexbar.png" "${pkgdir}/usr/share/icons/hicolor/48x48/apps/nexbar.png"
+  install -Dm644 "icons/128x128/nexbar.png" "${pkgdir}/usr/share/icons/hicolor/128x128/apps/nexbar.png"
+  install -Dm644 "icons/256x256/nexbar.png" "${pkgdir}/usr/share/icons/hicolor/256x256/apps/nexbar.png"
+  install -Dm644 "icons/scalable/nexbar.svg" "${pkgdir}/usr/share/icons/hicolor/scalable/apps/nexbar.svg"
+}
