@@ -1,23 +1,23 @@
 {
-    "versao":  "0.38.0",
-    "sha256":  "c19e3838dfa308329995534ebe5c0f3b092e8a18794f19e13669cb3f2635bb94",
-    "novidades":  "• Ilha fechada com o mais urgente\n• Quatro níveis, cada um com seu tamanho\n• Ações fora da ilha\n• Importantes ficam até você responder",
+    "versao":  "0.39.0",
+    "sha256":  "7a2ec1cd3ba295768216422ba8420409e55fb35058fb2054747ab3ca8ded0d08",
+    "novidades":  "• Números de aviso nos apps\n• Efeito ao passar o mouse\n• Fichas do que está acontecendo\n• Mais opções",
     "itens":  [
                   {
-                      "titulo":  "Ilha fechada com o mais urgente",
-                      "texto":  "Agente esperando, lembrete chegando, foco, música e clima aparecem na ordem que você escolhe."
+                      "titulo":  "Números de aviso nos apps",
+                      "texto":  "Cada app mostra quantas notificações tem na central."
                   },
                   {
-                      "titulo":  "Quatro níveis, cada um com seu tamanho",
-                      "texto":  "Ilha fechada, ações das teclas, avisos e importantes têm Compacto, Padrão e Grande separados, na mesma escala."
+                      "titulo":  "Efeito ao passar o mouse",
+                      "texto":  "Escolha entre Onda, Fundo, Subir, Contorno ou Nenhum."
                   },
                   {
-                      "titulo":  "Ações fora da ilha",
-                      "texto":  "Volume, brilho e as travas podem aparecer no centro da tela ou no canto, sem abrir a ilha."
+                      "titulo":  "Fichas do que está acontecendo",
+                      "texto":  "Agente esperando, foco, próximo lembrete e música podem aparecer entre os apps e o relógio, e abrem a aba certa da ilha."
                   },
                   {
-                      "titulo":  "Importantes ficam até você responder",
-                      "texto":  "Lembrete importante, agente esperando e fim do foco não somem sozinhos."
+                      "titulo":  "Mais opções",
+                      "texto":  "Marca dos apps abertos, data curta ou completa e bateria com porcentagem."
                   }
               ]
 }
