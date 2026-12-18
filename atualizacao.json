@@ -1,11 +1,19 @@
 {
-    "versao":  "0.43.2",
-    "sha256":  "5f7fa02b9532c04062a23cc6d138c04d58c7931aca3163889f3c72c130ef688f",
-    "novidades":  "• Traço da pílula fechada",
+    "versao":  "0.44.0",
+    "sha256":  "d1db73511c962a8d5e3c7bd88c58f25f796341d532803fa1b3827bf64119a079",
+    "novidades":  "• Boas-vindas\n• Pop-ups no tema\n• Licença em cartão",
     "itens":  [
                   {
-                      "titulo":  "Traço da pílula fechada",
-                      "texto":  "Seguia a cor de destaque (lima) e as cores de estado."
+                      "titulo":  "Boas-vindas",
+                      "texto":  "Na primeira abertura, três passos curtos: escolher o tema, onde ficam a ilha, a barra e a pílula, e ligar \"Iniciar com o Windows\", com a data em que o teste grátis termina."
+                  },
+                  {
+                      "titulo":  "Pop-ups no tema",
+                      "texto":  "Perguntas, confirmações, erros, busca de cidade, cartão do agente e ações fora da ilha ganham a mesma moldura: fundo do tema, borda fina, sombra e cantos 16."
+                  },
+                  {
+                      "titulo":  "Licença em cartão",
+                      "texto":  "O fim do teste mostra um cartão com o campo da chave, \"Ativar\", \"Comprar licença\" e \"Fechar o Nexbar\", no lugar da janela do Personalizar."
                   }
               ]
 }
