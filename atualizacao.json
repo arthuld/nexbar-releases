@@ -1,15 +1,11 @@
 {
-    "versao":  "0.27.0",
-    "sha256":  "a2580cb5c2187bbd14a2bfb870ba4f82ee8753f1c43a3a5ab9ee9b7669f62dfc",
-    "novidades":  "• Cidade por nome\n• Cores do clima no Início",
+    "versao":  "0.27.1",
+    "sha256":  "3386a3eb71ac3dccbcc64cb153e688a8f0858fe597c8a19a234c92a6d6296edc",
+    "novidades":  "• Clima",
     "itens":  [
                   {
-                      "titulo":  "Cidade por nome",
-                      "texto":  "Em Personalizar, Clima, o botão Escolher abre uma busca: digite o nome e escolha a cidade, de qualquer lugar do mundo."
-                  },
-                  {
-                      "titulo":  "Cores do clima no Início",
-                      "texto":  "Sol em amarelo, chuva na cor de destaque, e cada hora da previsão na cor do seu tempo."
+                      "titulo":  "Clima",
+                      "texto":  "A previsão e a busca de cidade funcionam de novo."
                   }
               ]
 }
