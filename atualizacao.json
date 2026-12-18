@@ -1,19 +1,11 @@
 {
-    "versao":  "0.43.0",
-    "sha256":  "d3ce23cf73663320efdf784063f8df9a5c0b202e5965b907c7b708061fc4a5d7",
-    "novidades":  "• Cores de estado únicas\n• Painel e ações com o fundo do tema\n• Hora na ilha fechada",
+    "versao":  "0.43.1",
+    "sha256":  "0a14b20288f682e48be18e4b9bcc969d09444b29f1450ff07a488dc9a04d73cb",
+    "novidades":  "• Pílula dos agentes verde",
     "itens":  [
                   {
-                      "titulo":  "Cores de estado únicas",
-                      "texto":  "\"Agente esperando\", foco e pausa têm uma cor só em todo o app, com versão legível no tema claro."
-                  },
-                  {
-                      "titulo":  "Painel e ações com o fundo do tema",
-                      "texto":  "O painel do relógio e a janela de ações fora da ilha usam o mesmo fundo, transparência e desfoque da ilha, e a janela de ações entra e sai suave."
-                  },
-                  {
-                      "titulo":  "Hora na ilha fechada",
-                      "texto":  "aparece como opção no Personalizar."
+                      "titulo":  "Pílula dos agentes verde",
+                      "texto":  "Fechada, a aba inteira era pintada na cor do estado e ignorava o tema."
                   }
               ]
 }
