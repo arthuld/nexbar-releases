@@ -1,11 +1,19 @@
 {
-    "versao":  "0.27.1",
-    "sha256":  "3386a3eb71ac3dccbcc64cb153e688a8f0858fe597c8a19a234c92a6d6296edc",
-    "novidades":  "• Clima",
+    "versao":  "0.28.0",
+    "sha256":  "a6b33488cea30e6be36f57433bfa389d0b5340f4814bdc2121f0624c42b43f97",
+    "novidades":  "• Aba Música\n• Pular para um trecho\n• Volume do player",
     "itens":  [
                   {
-                      "titulo":  "Clima",
-                      "texto":  "A previsão e a busca de cidade funcionam de novo."
+                      "titulo":  "Aba Música",
+                      "texto":  "A capa fica maior e a cor dela tinge o fundo da aba, mudando a cada música."
+                  },
+                  {
+                      "titulo":  "Pular para um trecho",
+                      "texto":  "Clique ou arraste a barra de progresso para ir a qualquer ponto da música."
+                  },
+                  {
+                      "titulo":  "Volume do player",
+                      "texto":  "Uma barra na própria aba muda só o volume do app que está tocando."
                   }
               ]
 }
