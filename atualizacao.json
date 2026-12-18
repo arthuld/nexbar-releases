@@ -1,19 +1,11 @@
 {
-    "versao":  "0.41.0",
-    "sha256":  "a8f0f62d3a25247f3f3a97983f6fe5722149f1e4b42dd3fc678ef40c9d07ebc9",
-    "novidades":  "• Grupos em cartões\n• Controles com movimento\n• Menu lateral",
+    "versao":  "0.42.0",
+    "sha256":  "c54acd92c7e1ff49c5b215ac4a803c024238fc99867c923432af4f5494feddfe",
+    "novidades":  "• Pílula dos agentes fechada",
     "itens":  [
                   {
-                      "titulo":  "Grupos em cartões",
-                      "texto":  "Cada parte do Personalizar fica num cartão arredondado, com o título acima."
-                  },
-                  {
-                      "titulo":  "Controles com movimento",
-                      "texto":  "O seletor desliza até a opção escolhida, a chave estica ao ser apertada e o botão do deslizante cresce com o mouse em cima, tudo na cor de destaque e respeitando a velocidade da animação."
-                  },
-                  {
-                      "titulo":  "Menu lateral",
-                      "texto":  "O grupo escolhido ganha um fundo suave na cor de destaque."
+                      "titulo":  "Pílula dos agentes fechada",
+                      "texto":  "Na borda fica só uma aba fina na cor do agente mais importante."
                   }
               ]
 }
