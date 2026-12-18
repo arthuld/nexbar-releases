@@ -1,11 +1,11 @@
 {
-    "versao":  "0.43.1",
-    "sha256":  "0a14b20288f682e48be18e4b9bcc969d09444b29f1450ff07a488dc9a04d73cb",
-    "novidades":  "• Pílula dos agentes verde",
+    "versao":  "0.43.2",
+    "sha256":  "5f7fa02b9532c04062a23cc6d138c04d58c7931aca3163889f3c72c130ef688f",
+    "novidades":  "• Traço da pílula fechada",
     "itens":  [
                   {
-                      "titulo":  "Pílula dos agentes verde",
-                      "texto":  "Fechada, a aba inteira era pintada na cor do estado e ignorava o tema."
+                      "titulo":  "Traço da pílula fechada",
+                      "texto":  "Seguia a cor de destaque (lima) e as cores de estado."
                   }
               ]
 }
