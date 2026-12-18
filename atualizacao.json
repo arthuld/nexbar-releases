@@ -1,19 +1,23 @@
 {
-    "versao":  "0.35.0",
-    "sha256":  "a1f593a9a2a0e0aba078f0c3fa6224c88b9558fd996224bd5b819014a2a4efe5",
-    "novidades":  "• Destaque Lima\n• Texto legível sobre o destaque\n• Tema claro",
+    "versao":  "0.36.0",
+    "sha256":  "95bb12b7d9a831d03ded2a2cfda1fbfd964ab9418d1574644bee7139ab8a6db5",
+    "novidades":  "• Até 12 fixados\n• Usados há pouco\n• Todos os apps num botão\n• Desligar e Reiniciar pedem um segundo clique",
     "itens":  [
                   {
-                      "titulo":  "Destaque Lima",
-                      "texto":  "O verde lima do site vira a cor de destaque padrão."
+                      "titulo":  "Até 12 fixados",
+                      "texto":  "O Iniciar mostra os fixados numa grade de seis colunas."
                   },
                   {
-                      "titulo":  "Texto legível sobre o destaque",
-                      "texto":  "Botões, chips e o dia de hoje escolhem texto escuro ou branco conforme a cor."
+                      "titulo":  "Usados há pouco",
+                      "texto":  "Os últimos apps abertos pelo Nexbar aparecem embaixo."
                   },
                   {
-                      "titulo":  "Tema claro",
-                      "texto":  "Usa um verde mais escuro, que aparece bem sobre o fundo branco."
+                      "titulo":  "Todos os apps num botão",
+                      "texto":  "A lista completa abre com um clique e volta com Voltar ou Esc."
+                  },
+                  {
+                      "titulo":  "Desligar e Reiniciar pedem um segundo clique",
+                      "texto":  "Nada desliga por engano."
                   }
               ]
 }
