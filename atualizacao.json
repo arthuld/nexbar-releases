@@ -1,23 +1,23 @@
 {
-    "versao":  "0.37.0",
-    "sha256":  "aa54c9b173ad339ad7eddf7d87d16ec32b60f99e327d606d8a5b9ac3ef45f198",
-    "novidades":  "• Hora grande no painel do relógio\n• Dias marcados\n• O que tem em cada dia\n• Foco no rodapé",
+    "versao":  "0.38.0",
+    "sha256":  "c19e3838dfa308329995534ebe5c0f3b092e8a18794f19e13669cb3f2635bb94",
+    "novidades":  "• Ilha fechada com o mais urgente\n• Quatro níveis, cada um com seu tamanho\n• Ações fora da ilha\n• Importantes ficam até você responder",
     "itens":  [
                   {
-                      "titulo":  "Hora grande no painel do relógio",
-                      "texto":  "A hora e a data por extenso ficam no topo, com o clima ao lado quando ele está ligado."
+                      "titulo":  "Ilha fechada com o mais urgente",
+                      "texto":  "Agente esperando, lembrete chegando, foco, música e clima aparecem na ordem que você escolhe."
                   },
                   {
-                      "titulo":  "Dias marcados",
-                      "texto":  "Dias com lembrete ganham um ponto, incluindo os que se repetem."
+                      "titulo":  "Quatro níveis, cada um com seu tamanho",
+                      "texto":  "Ilha fechada, ações das teclas, avisos e importantes têm Compacto, Padrão e Grande separados, na mesma escala."
                   },
                   {
-                      "titulo":  "O que tem em cada dia",
-                      "texto":  "Clique num dia para ver os lembretes e o feriado dele."
+                      "titulo":  "Ações fora da ilha",
+                      "texto":  "Volume, brilho e as travas podem aparecer no centro da tela ou no canto, sem abrir a ilha."
                   },
                   {
-                      "titulo":  "Foco no rodapé",
-                      "texto":  "Com um foco andando, uma faixa mostra o tempo que falta e abre a aba Tempo."
+                      "titulo":  "Importantes ficam até você responder",
+                      "texto":  "Lembrete importante, agente esperando e fim do foco não somem sozinhos."
                   }
               ]
 }
