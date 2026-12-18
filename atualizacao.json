@@ -1,15 +1,19 @@
 {
-    "versao":  "0.34.0",
-    "sha256":  "8870766260dc2f2f63202a4db09d96fad8af102d3f688ebe35e6a29a99ef8c22",
-    "novidades":  "• Pílula na borda\n• Quem espera vem na frente",
+    "versao":  "0.35.0",
+    "sha256":  "a1f593a9a2a0e0aba078f0c3fa6224c88b9558fd996224bd5b819014a2a4efe5",
+    "novidades":  "• Destaque Lima\n• Texto legível sobre o destaque\n• Tema claro",
     "itens":  [
                   {
-                      "titulo":  "Pílula na borda",
-                      "texto":  "A ilha lateral vira uma pílula com o resumo (\"2 trabalhando\")."
+                      "titulo":  "Destaque Lima",
+                      "texto":  "O verde lima do site vira a cor de destaque padrão."
                   },
                   {
-                      "titulo":  "Quem espera vem na frente",
-                      "texto":  "Um agente esperando abre a pílula com Abrir e Depois."
+                      "titulo":  "Texto legível sobre o destaque",
+                      "texto":  "Botões, chips e o dia de hoje escolhem texto escuro ou branco conforme a cor."
+                  },
+                  {
+                      "titulo":  "Tema claro",
+                      "texto":  "Usa um verde mais escuro, que aparece bem sobre o fundo branco."
                   }
               ]
 }
