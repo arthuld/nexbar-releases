@@ -1,15 +1,19 @@
 {
-    "versao":  "0.40.0",
-    "sha256":  "5ff29ab282ed73869ca2a4e7c2cfe17c40af179b27c9166cf0764af487329e99",
-    "novidades":  "• Arrastar para reordenar\n• Pelo teclado",
+    "versao":  "0.41.0",
+    "sha256":  "a8f0f62d3a25247f3f3a97983f6fe5722149f1e4b42dd3fc678ef40c9d07ebc9",
+    "novidades":  "• Grupos em cartões\n• Controles com movimento\n• Menu lateral",
     "itens":  [
                   {
-                      "titulo":  "Arrastar para reordenar",
-                      "texto":  "As abas da ilha e a ordem do que ela mostra fechada agora mudam de lugar arrastando pela alça ⋮⋮."
+                      "titulo":  "Grupos em cartões",
+                      "texto":  "Cada parte do Personalizar fica num cartão arredondado, com o título acima."
                   },
                   {
-                      "titulo":  "Pelo teclado",
-                      "texto":  "Com a linha em foco, Alt + ↑ e Alt + ↓ movem o item."
+                      "titulo":  "Controles com movimento",
+                      "texto":  "O seletor desliza até a opção escolhida, a chave estica ao ser apertada e o botão do deslizante cresce com o mouse em cima, tudo na cor de destaque e respeitando a velocidade da animação."
+                  },
+                  {
+                      "titulo":  "Menu lateral",
+                      "texto":  "O grupo escolhido ganha um fundo suave na cor de destaque."
                   }
               ]
 }
