@@ -1,23 +1,15 @@
 {
-    "versao":  "0.26.0",
-    "sha256":  "03b6ab19d952a00d462907b1911a277839015449d0b3e95768de1e0f68619463",
-    "novidades":  "• Clima\n• Avisos de teclas\n• Aviso de brilho\n• Aviso de mídia",
+    "versao":  "0.27.0",
+    "sha256":  "a2580cb5c2187bbd14a2bfb870ba4f82ee8753f1c43a3a5ab9ee9b7669f62dfc",
+    "novidades":  "• Cidade por nome\n• Cores do clima no Início",
     "itens":  [
                   {
-                      "titulo":  "Clima",
-                      "texto":  "Escolha a cidade em Personalizar, Clima, e o tempo aparece na aba Início e na ilha fechada."
+                      "titulo":  "Cidade por nome",
+                      "texto":  "Em Personalizar, Clima, o botão Escolher abre uma busca: digite o nome e escolha a cidade, de qualquer lugar do mundo."
                   },
                   {
-                      "titulo":  "Avisos de teclas",
-                      "texto":  "Tamanho, duração e estilo dos avisos de volume, travas e microfone se ajustam em Personalizar, Avisos de teclas."
-                  },
-                  {
-                      "titulo":  "Aviso de brilho",
-                      "texto":  "Nos notebooks, as teclas de brilho mostram o nível na ilha, como o volume."
-                  },
-                  {
-                      "titulo":  "Aviso de mídia",
-                      "texto":  "As teclas de tocar, pausar e trocar de música mostram na ilha o título e se está tocando."
+                      "titulo":  "Cores do clima no Início",
+                      "texto":  "Sol em amarelo, chuva na cor de destaque, e cada hora da previsão na cor do seu tempo."
                   }
               ]
 }
