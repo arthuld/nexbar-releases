@@ -1,23 +1,19 @@
 {
-    "versao":  "0.31.0",
-    "sha256":  "dd44c149fb0dd338c818153d1be7e12c611e90040bd64d1f32d335576a3c4881",
-    "novidades":  "• Aba Tempo\n• Lembretes na ilha\n• Lembrete importante\n• Fim do foco com o próximo passo",
+    "versao":  "0.32.0",
+    "sha256":  "dc65f08426754290fec84922042a4deb5c6db73b02e4a35bd22868ba273f375a",
+    "novidades":  "• Busca nos copiados\n• Miniaturas\n• Fixados separados",
     "itens":  [
                   {
-                      "titulo":  "Aba Tempo",
-                      "texto":  "O foco vira um anel grande com o tempo que falta e a hora em que acaba, e os lembretes de hoje aparecem em ordem."
+                      "titulo":  "Busca nos copiados",
+                      "texto":  "Procure qualquer coisa que você copiou, mesmo digitando sem acento."
                   },
                   {
-                      "titulo":  "Lembretes na ilha",
-                      "texto":  "Quando um lembrete vence, a ilha abre com Feito e Adiar, no lugar da janela no meio da tela."
+                      "titulo":  "Miniaturas",
+                      "texto":  "Imagens copiadas aparecem como miniatura, e links, textos e arquivos ganham uma marca do tipo."
                   },
                   {
-                      "titulo":  "Lembrete importante",
-                      "texto":  "Marque um lembrete como importante e ele chega grande, com várias opções de adiar."
-                  },
-                  {
-                      "titulo":  "Fim do foco com o próximo passo",
-                      "texto":  "Ao terminar um foco, um clique começa uma pausa de 5 minutos ou mais um foco."
+                      "titulo":  "Fixados separados",
+                      "texto":  "Os textos fixados ficam num cartão próprio no topo, e cada item diz há quanto tempo foi copiado."
                   }
               ]
 }
