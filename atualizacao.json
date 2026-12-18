@@ -1,19 +1,23 @@
 {
-    "versao":  "0.28.0",
-    "sha256":  "a6b33488cea30e6be36f57433bfa389d0b5340f4814bdc2121f0624c42b43f97",
-    "novidades":  "• Aba Música\n• Pular para um trecho\n• Volume do player",
+    "versao":  "0.29.0",
+    "sha256":  "862d0a23f095ff78e5fdc9fc00420acfcc8d8538e2e62fc2b6d9c990f3c88637",
+    "novidades":  "• Aba Controles\n• Silenciar ilha\n• Aba Sistema\n• Bateria na aba Sistema",
     "itens":  [
                   {
-                      "titulo":  "Aba Música",
-                      "texto":  "A capa fica maior e a cor dela tinge o fundo da aba, mudando a cada música."
+                      "titulo":  "Aba Controles",
+                      "texto":  "Volume e brilho viram colunas que enchem de baixo para cima, com clique, arraste e roda do mouse."
                   },
                   {
-                      "titulo":  "Pular para um trecho",
-                      "texto":  "Clique ou arraste a barra de progresso para ir a qualquer ponto da música."
+                      "titulo":  "Silenciar ilha",
+                      "texto":  "Um botão na aba Controles desliga as notificações dos apps na ilha."
                   },
                   {
-                      "titulo":  "Volume do player",
-                      "texto":  "Uma barra na própria aba muda só o volume do app que está tocando."
+                      "titulo":  "Aba Sistema",
+                      "texto":  "CPU, memória e GPU num só gráfico, com disco, rede e há quanto tempo o PC está ligado."
+                  },
+                  {
+                      "titulo":  "Bateria na aba Sistema",
+                      "texto":  "Carga, tempo até encher ou acabar, saúde da bateria e modo de energia, em notebooks."
                   }
               ]
 }
