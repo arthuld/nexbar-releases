@@ -1,19 +1,19 @@
 {
-    "versao":  "0.32.0",
-    "sha256":  "dc65f08426754290fec84922042a4deb5c6db73b02e4a35bd22868ba273f375a",
-    "novidades":  "• Busca nos copiados\n• Miniaturas\n• Fixados separados",
+    "versao":  "0.33.0",
+    "sha256":  "1273b3044f3eb39beaebc22afe7e8d61b365eae2afb2a4072ac6ce755c128fc0",
+    "novidades":  "• Ordem de chegada\n• Ícone de cada app\n• Dispensar uma por uma",
     "itens":  [
                   {
-                      "titulo":  "Busca nos copiados",
-                      "texto":  "Procure qualquer coisa que você copiou, mesmo digitando sem acento."
+                      "titulo":  "Ordem de chegada",
+                      "texto":  "As notificações aparecem da mais nova para a mais antiga, em \"Agora há pouco\" e \"Mais cedo\"."
                   },
                   {
-                      "titulo":  "Miniaturas",
-                      "texto":  "Imagens copiadas aparecem como miniatura, e links, textos e arquivos ganham uma marca do tipo."
+                      "titulo":  "Ícone de cada app",
+                      "texto":  "Cada linha mostra o ícone do app."
                   },
                   {
-                      "titulo":  "Fixados separados",
-                      "texto":  "Os textos fixados ficam num cartão próprio no topo, e cada item diz há quanto tempo foi copiado."
+                      "titulo":  "Dispensar uma por uma",
+                      "texto":  "Passe o mouse sobre uma notificação e clique no ✕."
                   }
               ]
 }
