@@ -1,11 +1,11 @@
 {
     "versao":  "0.25.0",
-    "sha256":  "ea4ca64f8cf1f68476cd068d205b4f7ed0add37963ae1aeab1eca40616a66842",
+    "sha256":  "ea27d034a34e18329e2337372a2e543d578b546e71180fef134e13cc2d8f0f0d",
     "novidades":  "• Layout da ilha fechada",
     "itens":  [
                   {
                       "titulo":  "Layout da ilha fechada",
-                      "texto":  "Em Personalizar, Forma e tamanho, escolha como a ilha parada mostra a hora: Simples, como antes."
+                      "texto":  "A ilha parada pode mostrar a data junto da hora, em Personalizar, Forma e tamanho."
                   }
               ]
 }
