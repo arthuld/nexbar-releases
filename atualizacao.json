@@ -1,19 +1,23 @@
 {
-    "versao":  "0.30.0",
-    "sha256":  "d09cc46d072a77a4751b72b89d7a443cd403495fb00b204d959dd9b1810f730b",
-    "novidades":  "• Quem espera você vem primeiro\n• Limites à vista quando importam\n• Balão com todos os limites",
+    "versao":  "0.31.0",
+    "sha256":  "dd44c149fb0dd338c818153d1be7e12c611e90040bd64d1f32d335576a3c4881",
+    "novidades":  "• Aba Tempo\n• Lembretes na ilha\n• Lembrete importante\n• Fim do foco com o próximo passo",
     "itens":  [
                   {
-                      "titulo":  "Quem espera você vem primeiro",
-                      "texto":  "O agente parado esperando sua resposta ganha um cartão em destaque, com Abrir o terminal e Lembrar depois."
+                      "titulo":  "Aba Tempo",
+                      "texto":  "O foco vira um anel grande com o tempo que falta e a hora em que acaba, e os lembretes de hoje aparecem em ordem."
                   },
                   {
-                      "titulo":  "Limites à vista quando importam",
-                      "texto":  "A partir de 70% de uso, o limite aparece na linha do agente, em laranja ou em vermelho quando esgota."
+                      "titulo":  "Lembretes na ilha",
+                      "texto":  "Quando um lembrete vence, a ilha abre com Feito e Adiar, no lugar da janela no meio da tela."
                   },
                   {
-                      "titulo":  "Balão com todos os limites",
-                      "texto":  "Passando o mouse sobre um agente, aparecem todos os limites e quando cada um renova."
+                      "titulo":  "Lembrete importante",
+                      "texto":  "Marque um lembrete como importante e ele chega grande, com várias opções de adiar."
+                  },
+                  {
+                      "titulo":  "Fim do foco com o próximo passo",
+                      "texto":  "Ao terminar um foco, um clique começa uma pausa de 5 minutos ou mais um foco."
                   }
               ]
 }
