@@ -1,11 +1,23 @@
 {
-    "versao":  "0.25.0",
-    "sha256":  "ea27d034a34e18329e2337372a2e543d578b546e71180fef134e13cc2d8f0f0d",
-    "novidades":  "• Layout da ilha fechada",
+    "versao":  "0.26.0",
+    "sha256":  "03b6ab19d952a00d462907b1911a277839015449d0b3e95768de1e0f68619463",
+    "novidades":  "• Clima\n• Avisos de teclas\n• Aviso de brilho\n• Aviso de mídia",
     "itens":  [
                   {
-                      "titulo":  "Layout da ilha fechada",
-                      "texto":  "A ilha parada pode mostrar a data junto da hora, em Personalizar, Forma e tamanho."
+                      "titulo":  "Clima",
+                      "texto":  "Escolha a cidade em Personalizar, Clima, e o tempo aparece na aba Início e na ilha fechada."
+                  },
+                  {
+                      "titulo":  "Avisos de teclas",
+                      "texto":  "Tamanho, duração e estilo dos avisos de volume, travas e microfone se ajustam em Personalizar, Avisos de teclas."
+                  },
+                  {
+                      "titulo":  "Aviso de brilho",
+                      "texto":  "Nos notebooks, as teclas de brilho mostram o nível na ilha, como o volume."
+                  },
+                  {
+                      "titulo":  "Aviso de mídia",
+                      "texto":  "As teclas de tocar, pausar e trocar de música mostram na ilha o título e se está tocando."
                   }
               ]
 }
