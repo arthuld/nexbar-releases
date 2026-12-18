@@ -1,23 +1,23 @@
 {
-    "versao":  "0.36.0",
-    "sha256":  "95bb12b7d9a831d03ded2a2cfda1fbfd964ab9418d1574644bee7139ab8a6db5",
-    "novidades":  "• Até 12 fixados\n• Usados há pouco\n• Todos os apps num botão\n• Desligar e Reiniciar pedem um segundo clique",
+    "versao":  "0.37.0",
+    "sha256":  "aa54c9b173ad339ad7eddf7d87d16ec32b60f99e327d606d8a5b9ac3ef45f198",
+    "novidades":  "• Hora grande no painel do relógio\n• Dias marcados\n• O que tem em cada dia\n• Foco no rodapé",
     "itens":  [
                   {
-                      "titulo":  "Até 12 fixados",
-                      "texto":  "O Iniciar mostra os fixados numa grade de seis colunas."
+                      "titulo":  "Hora grande no painel do relógio",
+                      "texto":  "A hora e a data por extenso ficam no topo, com o clima ao lado quando ele está ligado."
                   },
                   {
-                      "titulo":  "Usados há pouco",
-                      "texto":  "Os últimos apps abertos pelo Nexbar aparecem embaixo."
+                      "titulo":  "Dias marcados",
+                      "texto":  "Dias com lembrete ganham um ponto, incluindo os que se repetem."
                   },
                   {
-                      "titulo":  "Todos os apps num botão",
-                      "texto":  "A lista completa abre com um clique e volta com Voltar ou Esc."
+                      "titulo":  "O que tem em cada dia",
+                      "texto":  "Clique num dia para ver os lembretes e o feriado dele."
                   },
                   {
-                      "titulo":  "Desligar e Reiniciar pedem um segundo clique",
-                      "texto":  "Nada desliga por engano."
+                      "titulo":  "Foco no rodapé",
+                      "texto":  "Com um foco andando, uma faixa mostra o tempo que falta e abre a aba Tempo."
                   }
               ]
 }
