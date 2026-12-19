@@ -1,11 +1,25 @@
 {
-    "versao":  "0.45.1",
-    "sha256":  "814a4b53a8d367df3dee0319e0b36e4a7dc8480a7af57a3a1d0f72a694e7b369",
-    "novidades":  "• Logos dos agentes",
+    "versao":  "0.46.0",
+    "sha256":  "1953fc17727bbc37194bf85188faf42684b2440ec7764d70b83f8d657962d83b",
+    "novidades":  "• Nexbar em inglês\n• Datas e números na sua língua",
     "itens":  [
                   {
-                      "titulo":  "Logos dos agentes",
-                      "texto":  "Codex e Antigravity ficavam sobre um círculo da mesma cor do símbolo."
+                      "titulo":  "Nexbar em inglês",
+                      "texto":  "Ilha, barra, agentes, avisos e Personalizar."
+                  },
+                  {
+                      "titulo":  "Datas e números na sua língua",
+                      "texto":  "Dia da semana, mês e casa decimal seguem o idioma escolhido."
                   }
-              ]
+              ],
+    "itens_en":  [
+                     {
+                         "titulo":  "Nexbar in English",
+                         "texto":  "Island, taskbar, agents, alerts and settings."
+                     },
+                     {
+                         "titulo":  "Dates and numbers in your language",
+                         "texto":  "Weekday, month and decimal point follow the chosen language."
+                     }
+                 ]
 }
