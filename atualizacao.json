@@ -1,19 +1,15 @@
 {
-    "versao":  "0.44.0",
-    "sha256":  "d1db73511c962a8d5e3c7bd88c58f25f796341d532803fa1b3827bf64119a079",
-    "novidades":  "• Boas-vindas\n• Pop-ups no tema\n• Licença em cartão",
+    "versao":  "0.44.1",
+    "sha256":  "e692686579511a7d5d55429c57d38181cfbad3ceba903d443db8a81c31c3afdb",
+    "novidades":  "• Atualização que não reabria\n• Fechamento que travava",
     "itens":  [
                   {
-                      "titulo":  "Boas-vindas",
-                      "texto":  "Na primeira abertura, três passos curtos: escolher o tema, onde ficam a ilha, a barra e a pílula, e ligar \"Iniciar com o Windows\", com a data em que o teste grátis termina."
+                      "titulo":  "Atualização que não reabria",
+                      "texto":  "Se o Nexbar aberto travasse ao fechar, o instalador seguia em frente, o antigo ficava vivo segurando o lugar e o novo não abria."
                   },
                   {
-                      "titulo":  "Pop-ups no tema",
-                      "texto":  "Perguntas, confirmações, erros, busca de cidade, cartão do agente e ações fora da ilha ganham a mesma moldura: fundo do tema, borda fina, sombra e cantos 16."
-                  },
-                  {
-                      "titulo":  "Licença em cartão",
-                      "texto":  "O fim do teste mostra um cartão com o campo da chave, \"Ativar\", \"Comprar licença\" e \"Fechar o Nexbar\", no lugar da janela do Personalizar."
+                      "titulo":  "Fechamento que travava",
+                      "texto":  "O Nexbar sai sem passar pelo desmonte do Windows que podia prender o processo, e toda espera no fechamento tem prazo."
                   }
               ]
 }
