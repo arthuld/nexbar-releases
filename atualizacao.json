@@ -1,15 +1,23 @@
 {
-    "versao":  "0.44.1",
-    "sha256":  "e692686579511a7d5d55429c57d38181cfbad3ceba903d443db8a81c31c3afdb",
-    "novidades":  "• Atualização que não reabria\n• Fechamento que travava",
+    "versao":  "0.45.0",
+    "sha256":  "df7860e8b1b3077c806d3fdd9732b427b89c452896709ab9a8b50be1bca0c147",
+    "novidades":  "• Lateral em bolinhas\n• Lista direta\n• Limites do Claude com o app de desktop\n• Edição de texto de verdade",
     "itens":  [
                   {
-                      "titulo":  "Atualização que não reabria",
-                      "texto":  "Se o Nexbar aberto travasse ao fechar, o instalador seguia em frente, o antigo ficava vivo segurando o lugar e o novo não abria."
+                      "titulo":  "Lateral em bolinhas",
+                      "texto":  "Em repouso, uma bolinha por agente na cor do estado."
                   },
                   {
-                      "titulo":  "Fechamento que travava",
-                      "texto":  "O Nexbar sai sem passar pelo desmonte do Windows que podia prender o processo, e toda espera no fechamento tem prazo."
+                      "titulo":  "Lista direta",
+                      "texto":  "Passar o mouse na lateral abre a lista dos agentes de uma vez, sem o resumo no meio."
+                  },
+                  {
+                      "titulo":  "Limites do Claude com o app de desktop",
+                      "texto":  "O Nexbar pergunta ao Claude Code do terminal, sem gastar uso nem ler tokens."
+                  },
+                  {
+                      "titulo":  "Edição de texto de verdade",
+                      "texto":  "Cursor, setas, seleção e Ctrl+A, C, X, V e Z na busca do Iniciar, nos Guardados, na cidade e na chave de licença."
                   }
               ]
 }
