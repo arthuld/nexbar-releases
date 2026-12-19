@@ -1,23 +1,11 @@
 {
-    "versao":  "0.45.0",
-    "sha256":  "df7860e8b1b3077c806d3fdd9732b427b89c452896709ab9a8b50be1bca0c147",
-    "novidades":  "• Lateral em bolinhas\n• Lista direta\n• Limites do Claude com o app de desktop\n• Edição de texto de verdade",
+    "versao":  "0.45.1",
+    "sha256":  "814a4b53a8d367df3dee0319e0b36e4a7dc8480a7af57a3a1d0f72a694e7b369",
+    "novidades":  "• Logos dos agentes",
     "itens":  [
                   {
-                      "titulo":  "Lateral em bolinhas",
-                      "texto":  "Em repouso, uma bolinha por agente na cor do estado."
-                  },
-                  {
-                      "titulo":  "Lista direta",
-                      "texto":  "Passar o mouse na lateral abre a lista dos agentes de uma vez, sem o resumo no meio."
-                  },
-                  {
-                      "titulo":  "Limites do Claude com o app de desktop",
-                      "texto":  "O Nexbar pergunta ao Claude Code do terminal, sem gastar uso nem ler tokens."
-                  },
-                  {
-                      "titulo":  "Edição de texto de verdade",
-                      "texto":  "Cursor, setas, seleção e Ctrl+A, C, X, V e Z na busca do Iniciar, nos Guardados, na cidade e na chave de licença."
+                      "titulo":  "Logos dos agentes",
+                      "texto":  "Codex e Antigravity ficavam sobre um círculo da mesma cor do símbolo."
                   }
               ]
 }
