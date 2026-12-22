@@ -1,0 +1,4 @@
+# segredos e registros nunca entram aqui
+.env*
+*.dpapi
+*.log
