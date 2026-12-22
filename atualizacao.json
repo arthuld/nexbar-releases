@@ -1,25 +1,76 @@
 {
-    "versao":  "0.46.0",
-    "sha256":  "1953fc17727bbc37194bf85188faf42684b2440ec7764d70b83f8d657962d83b",
-    "novidades":  "• Nexbar em inglês\n• Datas e números na sua língua",
+    "versao":  "0.46.1",
+    "sha256":  "aca63d41d75a86e8eee33d4fc502aace9839cacb778c36761043df5183c845b0",
+    "novidades":  "• Feito e Adiar no lembrete\n• Configurações e lembretes protegidos\n• Atualizar com o teste vencido\n• Dias do teste certos\n• Cartão do agente\n• Desfazer completo\n• Remover licença\n• Textos em inglês",
     "itens":  [
                   {
-                      "titulo":  "Nexbar em inglês",
-                      "texto":  "Ilha, barra, agentes, avisos e Personalizar."
+                      "titulo":  "Feito e Adiar no lembrete",
+                      "texto":  "O aviso na ilha ganhou os dois botões."
                   },
                   {
-                      "titulo":  "Datas e números na sua língua",
-                      "texto":  "Dia da semana, mês e casa decimal seguem o idioma escolhido."
+                      "titulo":  "Configurações e lembretes protegidos",
+                      "texto":  "Se o arquivo não abrir, o Nexbar não grava por cima."
+                  },
+                  {
+                      "titulo":  "Atualizar com o teste vencido",
+                      "texto":  "A versão nova aparece antes da tela da licença."
+                  },
+                  {
+                      "titulo":  "Dias do teste certos",
+                      "texto":  "Vale a data do servidor."
+                  },
+                  {
+                      "titulo":  "Cartão do agente",
+                      "texto":  "Dá para levar o mouse até ele e clicar para abrir o app."
+                  },
+                  {
+                      "titulo":  "Desfazer completo",
+                      "texto":  "Volta também a cidade do clima e a ordem do que a ilha mostra."
+                  },
+                  {
+                      "titulo":  "Remover licença",
+                      "texto":  "Pergunta antes de apagar."
+                  },
+                  {
+                      "titulo":  "Textos em inglês",
+                      "texto":  "Os apps usados há pouco apareciam em português."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Nexbar in English",
-                         "texto":  "Island, taskbar, agents, alerts and settings."
+                         "titulo":  "Done and Snooze on reminders",
+                         "texto":  "The alert on the island now has both buttons."
                      },
                      {
-                         "titulo":  "Dates and numbers in your language",
-                         "texto":  "Weekday, month and decimal point follow the chosen language."
+                         "titulo":  "Protected settings and reminders",
+                         "texto":  "If the file won\u0027t open, Nexbar doesn\u0027t write over it."
+                     },
+                     {
+                         "titulo":  "Update after the trial ends",
+                         "texto":  "The new version shows up before the license screen."
+                     },
+                     {
+                         "titulo":  "Correct trial days",
+                         "texto":  "The server date is what counts."
+                     },
+                     {
+                         "titulo":  "Agent card",
+                         "texto":  "You can move the mouse onto it and click to open the app."
+                     },
+                     {
+                         "titulo":  "Complete undo",
+                         "texto":  "It also brings back the weather city and the order of what the island shows."
+                     },
+                     {
+                         "titulo":  "Remove license",
+                         "texto":  "It asks before deleting."
+                     },
+                     {
+                         "titulo":  "English texts",
+                         "texto":  "Recently used apps were showing in Portuguese."
                      }
-                 ]
+                 ],
+    "revogadas":  [
+
+                  ]
 }
