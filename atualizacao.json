@@ -1,25 +1,29 @@
 {
-    "versao":  "0.47.0",
-    "sha256":  "c55e05e2987bc28043bde6d032c81d0575a70f50bbf7cebd39c80bf370e2bd7d",
-    "novidades":  "• Barra com muitos apps\n• Atalho dos agentes opcional",
+    "versao":  "0.47.1",
+    "sha256":  "1b6a5ee722bbf4de882c58f045d77ebb67d564522c5966f7c5cf98f9608c2280",
+    "novidades":  "• Agente na barra\n• Cartão do agente\n• Boas-vindas",
     "itens":  [
                   {
-                      "titulo":  "Barra com muitos apps",
-                      "texto":  "Os ícones diminuem até caber, e o que sobrar fica no botão Mais."
+                      "titulo":  "Agente na barra",
+                      "texto":  "A ficha mostra o logotipo assim que ele carrega, sem ficar com um símbolo provisório."
                   },
                   {
-                      "titulo":  "Atalho dos agentes opcional",
-                      "texto":  "Dá para desligar o Win + Alt + A em Personalizar, Geral."
+                      "titulo":  "Cartão do agente",
+                      "texto":  "Nomes compridos, como \"Gemini 7 dias\", aparecem inteiros, e as barrinhas dos limites ficam alinhadas."
+                  },
+                  {
+                      "titulo":  "Boas-vindas",
+                      "texto":  "A ilha lateral aparece com o mesmo nome do resto do app."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Taskbar with many apps",
-                         "texto":  "Icons shrink to fit, and what is left goes into the More button."
+                         "titulo":  "Agent on the taskbar",
+                         "texto":  "The chip shows the logo as soon as it loads, instead of keeping a placeholder."
                      },
                      {
-                         "titulo":  "Optional agents shortcut",
-                         "texto":  "You can turn off Win + Alt + A in Customize, General."
+                         "titulo":  "Agent card",
+                         "texto":  "Long names, such as \"Gemini 7 days\", show in full, and the limit bars line up."
                      }
                  ],
     "revogadas":  [

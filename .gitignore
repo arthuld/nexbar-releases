@@ -1,4 +1,11 @@
-# segredos e registros nunca entram aqui
-.env*
-*.dpapi
+.claude/
 *.log
+# segredos nunca entram aqui
+.env*
+.dev.vars*
+*.dpapi
+*.chave
+*.pfx
+*.p12
+*.pem
+*.key
