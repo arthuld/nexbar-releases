@@ -1,41 +1,25 @@
 {
-    "versao":  "0.47.2",
-    "sha256":  "017f5621b8d174633558166e4afc500e13699750fc1f6c6c8d466f3b07b2ecc7",
-    "novidades":  "• Iniciar pelo teclado\n• Lateral dos agentes\n• App pedindo atenção\n• Leitor de tela",
+    "versao":  "0.48.0",
+    "sha256":  "7b5bba9479fba35c5e06504a5ed86f90498b9e06aebf60195ecc2adb58d6a4ea",
+    "novidades":  "• Acabamento da barra e dos menus\n• Vidro do seu jeito",
     "itens":  [
                   {
-                      "titulo":  "Iniciar pelo teclado",
-                      "texto":  "A primeira seta para baixo já vai para o primeiro app."
+                      "titulo":  "Acabamento da barra e dos menus",
+                      "texto":  "Cada um pode ser igual à ilha, preto, de vidro ou sólido, em Personalizar, Barra."
                   },
                   {
-                      "titulo":  "Lateral dos agentes",
-                      "texto":  "O cartão aberto não fecha mais quando um agente só muda de estado."
-                  },
-                  {
-                      "titulo":  "App pedindo atenção",
-                      "texto":  "A dica do ícone na barra e o leitor de tela agora avisam."
-                  },
-                  {
-                      "titulo":  "Leitor de tela",
-                      "texto":  "O aviso importante diz do que se trata, fixar e tirar da lista dizem qual é o item, e o botão de parar o foco tem o nome certo."
+                      "titulo":  "Vidro do seu jeito",
+                      "texto":  "Escolha o tom claro ou escuro e a opacidade."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Start from the keyboard",
-                         "texto":  "The first down arrow goes straight to the first app."
+                         "titulo":  "Taskbar and menu finish",
+                         "texto":  "Each one can match the island or be black, glass or solid, in Customize, Taskbar."
                      },
                      {
-                         "titulo":  "Agents side panel",
-                         "texto":  "An open card no longer closes when an agent only changes status."
-                     },
-                     {
-                         "titulo":  "App requesting attention",
-                         "texto":  "The icon tip on the taskbar and the screen reader now say so."
-                     },
-                     {
-                         "titulo":  "Screen reader",
-                         "texto":  "Important alerts say what they are about, pin and remove say which item, and the stop focus button has the right name."
+                         "titulo":  "Glass your way",
+                         "texto":  "Pick a light or dark tone and the opacity."
                      }
                  ],
     "revogadas":  [
