@@ -1,25 +1,41 @@
 {
-    "versao":  "0.48.0",
-    "sha256":  "7b5bba9479fba35c5e06504a5ed86f90498b9e06aebf60195ecc2adb58d6a4ea",
-    "novidades":  "• Acabamento da barra e dos menus\n• Vidro do seu jeito",
+    "versao":  "0.49.0",
+    "sha256":  "c42ce2b3c81f7fafdb646bbe041c11af9575f437166070fbfba5285b65049b4f",
+    "novidades":  "• Tudo pelo teclado\n• Texto grande do Windows\n• Alto Contraste do Windows\n• Último grupo guardado",
     "itens":  [
                   {
-                      "titulo":  "Acabamento da barra e dos menus",
-                      "texto":  "Cada um pode ser igual à ilha, preto, de vidro ou sólido, em Personalizar, Barra."
+                      "titulo":  "Tudo pelo teclado",
+                      "texto":  "Win + Alt + F leva o teclado para a barra."
                   },
                   {
-                      "titulo":  "Vidro do seu jeito",
-                      "texto":  "Escolha o tom claro ou escuro e a opacidade."
+                      "titulo":  "Texto grande do Windows",
+                      "texto":  "A ilha, os painéis e o Personalizar crescem por inteiro, sem cortar letras."
+                  },
+                  {
+                      "titulo":  "Alto Contraste do Windows",
+                      "texto":  "Escolhido, desligado e medidores aparecem com clareza."
+                  },
+                  {
+                      "titulo":  "Último grupo guardado",
+                      "texto":  "O Personalizar reabre onde você parou, e Ctrl + vírgula abre a partir de uma janela do Nexbar."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Taskbar and menu finish",
-                         "texto":  "Each one can match the island or be black, glass or solid, in Customize, Taskbar."
+                         "titulo":  "Everything from the keyboard",
+                         "texto":  "Win + Alt + F moves the keyboard to the taskbar."
                      },
                      {
-                         "titulo":  "Glass your way",
-                         "texto":  "Pick a light or dark tone and the opacity."
+                         "titulo":  "Windows large text",
+                         "texto":  "The island, panels and Customize grow as a whole, without cutting letters."
+                     },
+                     {
+                         "titulo":  "Windows High Contrast",
+                         "texto":  "Selected, disabled and meters are easy to tell apart."
+                     },
+                     {
+                         "titulo":  "Last group remembered",
+                         "texto":  "Customize reopens where you left off, and Ctrl + comma opens it from a Nexbar window."
                      }
                  ],
     "revogadas":  [
