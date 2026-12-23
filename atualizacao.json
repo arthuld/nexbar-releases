@@ -1,33 +1,73 @@
 {
-    "versao":  "0.50.0",
-    "sha256":  "41697639145913d0472490e046751fd9fcca44199fe35346dfe2d5f2aae01c2a",
-    "novidades":  "• Lateral dos agentes nova\n• Detalhe na própria lista\n• Detalhe pelo teclado",
+    "versao":  "0.50.1",
+    "sha256":  "fd16eb7fa276c34c7ede97c576123ddf35d8023ceb3e3b1a9c233848f2c6c634",
+    "novidades":  "• Pop-ups mais suaves\n• Personalizar com rolagem suave\n• Miniaturas da barra\n• Tempo dos agentes\n• Nomes mais claros\n• Cor de destaque no Personalizar\n• Pop-up saindo\n• Memória",
     "itens":  [
                   {
-                      "titulo":  "Lateral dos agentes nova",
-                      "texto":  "Cada linha diz o que o agente está fazendo e há quanto tempo, com o limite mais apertado ao lado."
+                      "titulo":  "Pop-ups mais suaves",
+                      "texto":  "Fechar com Alt+F4 agora esmaece, como no Esc."
                   },
                   {
-                      "titulo":  "Detalhe na própria lista",
-                      "texto":  "A setinha abre os limites e as sessões ali mesmo."
+                      "titulo":  "Personalizar com rolagem suave",
+                      "texto":  "A página desliza até o lugar, também com Home, End, Page Up e Page Down."
                   },
                   {
-                      "titulo":  "Detalhe pelo teclado",
-                      "texto":  "Na lateral, as setas para a direita e para a esquerda abrem e fecham o detalhe."
+                      "titulo":  "Miniaturas da barra",
+                      "texto":  "Esmaecem antes de sumir e voltam de onde estavam se o mouse retornar ao ícone."
+                  },
+                  {
+                      "titulo":  "Tempo dos agentes",
+                      "texto":  "\"Trabalhando há 5 min\" conta desde o começo do trabalho."
+                  },
+                  {
+                      "titulo":  "Nomes mais claros",
+                      "texto":  "As duas opções chamadas \"Avisos\" viraram \"Tamanho dos avisos\" e \"Tempo dos avisos\"."
+                  },
+                  {
+                      "titulo":  "Cor de destaque no Personalizar",
+                      "texto":  "Setas das listas, ícone do grupo aberto e \"Restaurar padrões\" ficam em tom neutro."
+                  },
+                  {
+                      "titulo":  "Pop-up saindo",
+                      "texto":  "A barra de andamento não aparece mais por cima dos botões enquanto a janela some."
+                  },
+                  {
+                      "titulo":  "Memória",
+                      "texto":  "Fechar o Personalizar no meio de uma animação não deixa mais memória presa."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "New agents side panel",
-                         "texto":  "Each row says what the agent is doing and for how long, with the tightest limit next to it."
+                         "titulo":  "Smoother pop-ups",
+                         "texto":  "Closing with Alt+F4 now fades out, just like Esc."
                      },
                      {
-                         "titulo":  "Details in the list",
-                         "texto":  "The arrow opens limits and sessions right there."
+                         "titulo":  "Smooth scrolling in Customize",
+                         "texto":  "The page glides into place, also with Home, End, Page Up and Page Down."
                      },
                      {
-                         "titulo":  "Details from the keyboard",
-                         "texto":  "In the side panel, the right and left arrows open and close the details."
+                         "titulo":  "Taskbar thumbnails",
+                         "texto":  "They fade before disappearing and pick up where they were if the mouse returns to the icon."
+                     },
+                     {
+                         "titulo":  "Agent times",
+                         "texto":  "\"Working for 5 min\" counts from the start of the work."
+                     },
+                     {
+                         "titulo":  "Clearer names",
+                         "texto":  "The two options called \"Alerts\" are now \"Alert size\" and \"Alert duration\"."
+                     },
+                     {
+                         "titulo":  "Accent color in Customize",
+                         "texto":  "List arrows, the icon of the open group and \"Restore defaults\" stay neutral."
+                     },
+                     {
+                         "titulo":  "Closing pop-ups",
+                         "texto":  "The progress bar no longer shows over the buttons while the window fades."
+                     },
+                     {
+                         "titulo":  "Memory",
+                         "texto":  "Closing Customize in the middle of an animation no longer leaves memory in use."
                      }
                  ],
     "revogadas":  [
