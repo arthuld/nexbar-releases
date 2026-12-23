@@ -1,41 +1,33 @@
 {
-    "versao":  "0.49.0",
-    "sha256":  "c42ce2b3c81f7fafdb646bbe041c11af9575f437166070fbfba5285b65049b4f",
-    "novidades":  "• Tudo pelo teclado\n• Texto grande do Windows\n• Alto Contraste do Windows\n• Último grupo guardado",
+    "versao":  "0.50.0",
+    "sha256":  "41697639145913d0472490e046751fd9fcca44199fe35346dfe2d5f2aae01c2a",
+    "novidades":  "• Lateral dos agentes nova\n• Detalhe na própria lista\n• Detalhe pelo teclado",
     "itens":  [
                   {
-                      "titulo":  "Tudo pelo teclado",
-                      "texto":  "Win + Alt + F leva o teclado para a barra."
+                      "titulo":  "Lateral dos agentes nova",
+                      "texto":  "Cada linha diz o que o agente está fazendo e há quanto tempo, com o limite mais apertado ao lado."
                   },
                   {
-                      "titulo":  "Texto grande do Windows",
-                      "texto":  "A ilha, os painéis e o Personalizar crescem por inteiro, sem cortar letras."
+                      "titulo":  "Detalhe na própria lista",
+                      "texto":  "A setinha abre os limites e as sessões ali mesmo."
                   },
                   {
-                      "titulo":  "Alto Contraste do Windows",
-                      "texto":  "Escolhido, desligado e medidores aparecem com clareza."
-                  },
-                  {
-                      "titulo":  "Último grupo guardado",
-                      "texto":  "O Personalizar reabre onde você parou, e Ctrl + vírgula abre a partir de uma janela do Nexbar."
+                      "titulo":  "Detalhe pelo teclado",
+                      "texto":  "Na lateral, as setas para a direita e para a esquerda abrem e fecham o detalhe."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Everything from the keyboard",
-                         "texto":  "Win + Alt + F moves the keyboard to the taskbar."
+                         "titulo":  "New agents side panel",
+                         "texto":  "Each row says what the agent is doing and for how long, with the tightest limit next to it."
                      },
                      {
-                         "titulo":  "Windows large text",
-                         "texto":  "The island, panels and Customize grow as a whole, without cutting letters."
+                         "titulo":  "Details in the list",
+                         "texto":  "The arrow opens limits and sessions right there."
                      },
                      {
-                         "titulo":  "Windows High Contrast",
-                         "texto":  "Selected, disabled and meters are easy to tell apart."
-                     },
-                     {
-                         "titulo":  "Last group remembered",
-                         "texto":  "Customize reopens where you left off, and Ctrl + comma opens it from a Nexbar window."
+                         "titulo":  "Details from the keyboard",
+                         "texto":  "In the side panel, the right and left arrows open and close the details."
                      }
                  ],
     "revogadas":  [
