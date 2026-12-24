@@ -1,57 +1,25 @@
 {
-    "versao":  "0.51.0",
-    "sha256":  "835f042645db4cfb66349e0f238e9f397ddeb74f42707bd4587b594f7e053d13",
-    "novidades":  "• Barra superior\n• Um painel por símbolo\n• Controles rápidos\n• Menus à esquerda\n• Do seu jeito\n• Em todos os monitores",
+    "versao":  "0.51.1",
+    "sha256":  "35bfd4717a937378873b2231c38f17ab025ca142b94b6a77981e41120d766767",
+    "novidades":  "• Janelas maximizadas abaixo da barra superior\n• Topo livre ao sair",
     "itens":  [
                   {
-                      "titulo":  "Barra superior",
-                      "texto":  "Uma barra no topo da tela, com a ilha no meio: o app em uso e os menus à esquerda."
+                      "titulo":  "Janelas maximizadas abaixo da barra superior",
+                      "texto":  "Os botões de fechar, maximizar e minimizar não ficam mais escondidos atrás dela."
                   },
                   {
-                      "titulo":  "Um painel por símbolo",
-                      "texto":  "Rede, volume, bateria, agentes, busca e calendário abrem logo abaixo do símbolo."
-                  },
-                  {
-                      "titulo":  "Controles rápidos",
-                      "texto":  "Wi-Fi, Bluetooth, foco, microfone, música, brilho e volume num painel só."
-                  },
-                  {
-                      "titulo":  "Menus à esquerda",
-                      "texto":  "O N, o app em uso, Janelas, Recentes e Ações."
-                  },
-                  {
-                      "titulo":  "Do seu jeito",
-                      "texto":  "Fundo de vidro, preto, sólido ou nenhum."
-                  },
-                  {
-                      "titulo":  "Em todos os monitores",
-                      "texto":  "Cada monitor extra ganha a própria barra, com o app em uso nele."
+                      "titulo":  "Topo livre ao sair",
+                      "texto":  "Quando o Nexbar fecha, mesmo numa queda, o espaço da barra superior volta para as janelas."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Top bar",
-                         "texto":  "A bar at the top of the screen, with the island in the middle: the current app and menus on the left."
+                         "titulo":  "Maximized windows below the top bar",
+                         "texto":  "The close, maximize and minimize buttons no longer end up hidden behind it."
                      },
                      {
-                         "titulo":  "One panel per symbol",
-                         "texto":  "Network, volume, battery, agents, search and calendar open right below their symbol."
-                     },
-                     {
-                         "titulo":  "Quick controls",
-                         "texto":  "Wi-Fi, Bluetooth, focus, microphone, music, brightness and volume in one panel."
-                     },
-                     {
-                         "titulo":  "Menus on the left",
-                         "texto":  "The N, the current app, Windows, Recents and Actions."
-                     },
-                     {
-                         "titulo":  "Your way",
-                         "texto":  "Glass, black, solid or no background."
-                     },
-                     {
-                         "titulo":  "On every monitor",
-                         "texto":  "Each extra monitor gets its own bar, with the app in use there."
+                         "titulo":  "Top edge free on exit",
+                         "texto":  "When Nexbar closes, even after a crash, the space used by the top bar goes back to your windows."
                      }
                  ],
     "revogadas":  [
