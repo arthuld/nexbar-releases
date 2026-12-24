@@ -1,17 +1,41 @@
 {
-    "versao":  "0.51.2",
-    "sha256":  "a1f60b1483ca672cdb113b7d0fa89bfd2d8ea7a8ade6296278a4fecf53a6517c",
-    "novidades":  "• Ilha na frente da barra superior",
+    "versao":  "0.52.0",
+    "sha256":  "7c136ae7e03a71659106bc66a286975077b4de254b7ee00a73ff1adade666a1a",
+    "novidades":  "• Menus com a cara do Nexbar\n• Janelas no menu do app\n• Botão direito em mais lugares\n• Menus pelo teclado",
     "itens":  [
                   {
-                      "titulo":  "Ilha na frente da barra superior",
-                      "texto":  "A ilha não fica mais escondida atrás da barra superior, em qualquer opção de \"Quando aparece\", inclusive o traço no topo."
+                      "titulo":  "Menus com a cara do Nexbar",
+                      "texto":  "Os menus do botão direito e os da barra superior seguem o seu tema e o seu fundo, no lugar dos menus do Windows."
+                  },
+                  {
+                      "titulo":  "Janelas no menu do app",
+                      "texto":  "O botão direito num app da barra lista as janelas abertas, com a última usada marcada."
+                  },
+                  {
+                      "titulo":  "Botão direito em mais lugares",
+                      "texto":  "Agora também na lateral dos agentes e nas miniaturas."
+                  },
+                  {
+                      "titulo":  "Menus pelo teclado",
+                      "texto":  "A tecla de menu e Shift + F10 abrem o menu do item em foco, na ilha, nas barras, na lateral, nas miniaturas e no Iniciar."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Island in front of the top bar",
-                         "texto":  "The island no longer hides behind the top bar, whichever \"When it shows\" option you use, including the line at the top."
+                         "titulo":  "Menus that look like Nexbar",
+                         "texto":  "Right-click menus and the ones in the top bar follow your theme and background, instead of the Windows menus."
+                     },
+                     {
+                         "titulo":  "Windows in the app menu",
+                         "texto":  "Right-click an app in the bar to see its open windows, with the last one used checked."
+                     },
+                     {
+                         "titulo":  "Right-click in more places",
+                         "texto":  "Now also in the agents side panel and on thumbnails."
+                     },
+                     {
+                         "titulo":  "Menus from the keyboard",
+                         "texto":  "The menu key and Shift + F10 open the menu of the focused item, in the island, the bars, the side panel, thumbnails and Start."
                      }
                  ],
     "revogadas":  [
