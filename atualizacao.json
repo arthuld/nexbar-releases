@@ -1,25 +1,17 @@
 {
-    "versao":  "0.51.1",
-    "sha256":  "35bfd4717a937378873b2231c38f17ab025ca142b94b6a77981e41120d766767",
-    "novidades":  "• Janelas maximizadas abaixo da barra superior\n• Topo livre ao sair",
+    "versao":  "0.51.2",
+    "sha256":  "a1f60b1483ca672cdb113b7d0fa89bfd2d8ea7a8ade6296278a4fecf53a6517c",
+    "novidades":  "• Ilha na frente da barra superior",
     "itens":  [
                   {
-                      "titulo":  "Janelas maximizadas abaixo da barra superior",
-                      "texto":  "Os botões de fechar, maximizar e minimizar não ficam mais escondidos atrás dela."
-                  },
-                  {
-                      "titulo":  "Topo livre ao sair",
-                      "texto":  "Quando o Nexbar fecha, mesmo numa queda, o espaço da barra superior volta para as janelas."
+                      "titulo":  "Ilha na frente da barra superior",
+                      "texto":  "A ilha não fica mais escondida atrás da barra superior, em qualquer opção de \"Quando aparece\", inclusive o traço no topo."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Maximized windows below the top bar",
-                         "texto":  "The close, maximize and minimize buttons no longer end up hidden behind it."
-                     },
-                     {
-                         "titulo":  "Top edge free on exit",
-                         "texto":  "When Nexbar closes, even after a crash, the space used by the top bar goes back to your windows."
+                         "titulo":  "Island in front of the top bar",
+                         "texto":  "The island no longer hides behind the top bar, whichever \"When it shows\" option you use, including the line at the top."
                      }
                  ],
     "revogadas":  [
