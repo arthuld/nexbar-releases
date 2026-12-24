@@ -1,41 +1,41 @@
 {
-    "versao":  "0.52.0",
-    "sha256":  "7c136ae7e03a71659106bc66a286975077b4de254b7ee00a73ff1adade666a1a",
-    "novidades":  "• Menus com a cara do Nexbar\n• Janelas no menu do app\n• Botão direito em mais lugares\n• Menus pelo teclado",
+    "versao":  "0.53.0",
+    "sha256":  "ea8ae5fdad01f39d476dac5118f058c67e34f1a5a71011d688c1df67fd697d7b",
+    "novidades":  "• Pop-ups com a cara do Nexbar\n• Pop-ups com o fundo dos menus\n• Escolhas mais rápidas\n• Atualização mais clara",
     "itens":  [
                   {
-                      "titulo":  "Menus com a cara do Nexbar",
-                      "texto":  "Os menus do botão direito e os da barra superior seguem o seu tema e o seu fundo, no lugar dos menus do Windows."
+                      "titulo":  "Pop-ups com a cara do Nexbar",
+                      "texto":  "Atualização, lembrete, licença, conexão de agentes, avisos de erro e boas-vindas ficaram mais compactos, com o conteúdo em cartões, como os painéis da barra superior."
                   },
                   {
-                      "titulo":  "Janelas no menu do app",
-                      "texto":  "O botão direito num app da barra lista as janelas abertas, com a última usada marcada."
+                      "titulo":  "Pop-ups com o fundo dos menus",
+                      "texto":  "Vidro, preto ou sólido: eles seguem Acabamento dos menus, em Personalizar."
                   },
                   {
-                      "titulo":  "Botão direito em mais lugares",
-                      "texto":  "Agora também na lateral dos agentes e nas miniaturas."
+                      "titulo":  "Escolhas mais rápidas",
+                      "texto":  "Importante e Iniciar com o Windows viraram chaves, e as boas-vindas mostram a cor de cada tema."
                   },
                   {
-                      "titulo":  "Menus pelo teclado",
-                      "texto":  "A tecla de menu e Shift + F10 abrem o menu do item em foco, na ilha, nas barras, na lateral, nas miniaturas e no Iniciar."
+                      "titulo":  "Atualização mais clara",
+                      "texto":  "A janela mostra de qual versão para qual você vai e a porcentagem já baixada."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Menus that look like Nexbar",
-                         "texto":  "Right-click menus and the ones in the top bar follow your theme and background, instead of the Windows menus."
+                         "titulo":  "Pop-ups that look like Nexbar",
+                         "texto":  "Update, reminder, license, agent connection, error and welcome windows are more compact, with content in cards, like the top bar panels."
                      },
                      {
-                         "titulo":  "Windows in the app menu",
-                         "texto":  "Right-click an app in the bar to see its open windows, with the last one used checked."
+                         "titulo":  "Pop-ups with the menu background",
+                         "texto":  "Glass, black or solid: they follow Menu finish, in Customize."
                      },
                      {
-                         "titulo":  "Right-click in more places",
-                         "texto":  "Now also in the agents side panel and on thumbnails."
+                         "titulo":  "Quicker choices",
+                         "texto":  "Important and Start with Windows are now switches, and the welcome window shows the color of each theme."
                      },
                      {
-                         "titulo":  "Menus from the keyboard",
-                         "texto":  "The menu key and Shift + F10 open the menu of the focused item, in the island, the bars, the side panel, thumbnails and Start."
+                         "titulo":  "Clearer updates",
+                         "texto":  "The window shows which version you are moving from and to, and how much has been downloaded."
                      }
                  ],
     "revogadas":  [
