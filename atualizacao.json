@@ -1,73 +1,57 @@
 {
-    "versao":  "0.50.1",
-    "sha256":  "fd16eb7fa276c34c7ede97c576123ddf35d8023ceb3e3b1a9c233848f2c6c634",
-    "novidades":  "• Pop-ups mais suaves\n• Personalizar com rolagem suave\n• Miniaturas da barra\n• Tempo dos agentes\n• Nomes mais claros\n• Cor de destaque no Personalizar\n• Pop-up saindo\n• Memória",
+    "versao":  "0.51.0",
+    "sha256":  "835f042645db4cfb66349e0f238e9f397ddeb74f42707bd4587b594f7e053d13",
+    "novidades":  "• Barra superior\n• Um painel por símbolo\n• Controles rápidos\n• Menus à esquerda\n• Do seu jeito\n• Em todos os monitores",
     "itens":  [
                   {
-                      "titulo":  "Pop-ups mais suaves",
-                      "texto":  "Fechar com Alt+F4 agora esmaece, como no Esc."
+                      "titulo":  "Barra superior",
+                      "texto":  "Uma barra no topo da tela, com a ilha no meio: o app em uso e os menus à esquerda."
                   },
                   {
-                      "titulo":  "Personalizar com rolagem suave",
-                      "texto":  "A página desliza até o lugar, também com Home, End, Page Up e Page Down."
+                      "titulo":  "Um painel por símbolo",
+                      "texto":  "Rede, volume, bateria, agentes, busca e calendário abrem logo abaixo do símbolo."
                   },
                   {
-                      "titulo":  "Miniaturas da barra",
-                      "texto":  "Esmaecem antes de sumir e voltam de onde estavam se o mouse retornar ao ícone."
+                      "titulo":  "Controles rápidos",
+                      "texto":  "Wi-Fi, Bluetooth, foco, microfone, música, brilho e volume num painel só."
                   },
                   {
-                      "titulo":  "Tempo dos agentes",
-                      "texto":  "\"Trabalhando há 5 min\" conta desde o começo do trabalho."
+                      "titulo":  "Menus à esquerda",
+                      "texto":  "O N, o app em uso, Janelas, Recentes e Ações."
                   },
                   {
-                      "titulo":  "Nomes mais claros",
-                      "texto":  "As duas opções chamadas \"Avisos\" viraram \"Tamanho dos avisos\" e \"Tempo dos avisos\"."
+                      "titulo":  "Do seu jeito",
+                      "texto":  "Fundo de vidro, preto, sólido ou nenhum."
                   },
                   {
-                      "titulo":  "Cor de destaque no Personalizar",
-                      "texto":  "Setas das listas, ícone do grupo aberto e \"Restaurar padrões\" ficam em tom neutro."
-                  },
-                  {
-                      "titulo":  "Pop-up saindo",
-                      "texto":  "A barra de andamento não aparece mais por cima dos botões enquanto a janela some."
-                  },
-                  {
-                      "titulo":  "Memória",
-                      "texto":  "Fechar o Personalizar no meio de uma animação não deixa mais memória presa."
+                      "titulo":  "Em todos os monitores",
+                      "texto":  "Cada monitor extra ganha a própria barra, com o app em uso nele."
                   }
               ],
     "itens_en":  [
                      {
-                         "titulo":  "Smoother pop-ups",
-                         "texto":  "Closing with Alt+F4 now fades out, just like Esc."
+                         "titulo":  "Top bar",
+                         "texto":  "A bar at the top of the screen, with the island in the middle: the current app and menus on the left."
                      },
                      {
-                         "titulo":  "Smooth scrolling in Customize",
-                         "texto":  "The page glides into place, also with Home, End, Page Up and Page Down."
+                         "titulo":  "One panel per symbol",
+                         "texto":  "Network, volume, battery, agents, search and calendar open right below their symbol."
                      },
                      {
-                         "titulo":  "Taskbar thumbnails",
-                         "texto":  "They fade before disappearing and pick up where they were if the mouse returns to the icon."
+                         "titulo":  "Quick controls",
+                         "texto":  "Wi-Fi, Bluetooth, focus, microphone, music, brightness and volume in one panel."
                      },
                      {
-                         "titulo":  "Agent times",
-                         "texto":  "\"Working for 5 min\" counts from the start of the work."
+                         "titulo":  "Menus on the left",
+                         "texto":  "The N, the current app, Windows, Recents and Actions."
                      },
                      {
-                         "titulo":  "Clearer names",
-                         "texto":  "The two options called \"Alerts\" are now \"Alert size\" and \"Alert duration\"."
+                         "titulo":  "Your way",
+                         "texto":  "Glass, black, solid or no background."
                      },
                      {
-                         "titulo":  "Accent color in Customize",
-                         "texto":  "List arrows, the icon of the open group and \"Restore defaults\" stay neutral."
-                     },
-                     {
-                         "titulo":  "Closing pop-ups",
-                         "texto":  "The progress bar no longer shows over the buttons while the window fades."
-                     },
-                     {
-                         "titulo":  "Memory",
-                         "texto":  "Closing Customize in the middle of an animation no longer leaves memory in use."
+                         "titulo":  "On every monitor",
+                         "texto":  "Each extra monitor gets its own bar, with the app in use there."
                      }
                  ],
     "revogadas":  [
